@@ -7,8 +7,8 @@ Couleurs Material 3 dynamiques pour Android, **sans la classe `DynamicColors` de
 *English: dynamic Material 3 colors for Android that work on devices without Material You (Android 11 and below, and some Android 12+ devices), built without relying on Google's `DynamicColors`. Designed for Sketchware Pro. Alpha, tested on Android 10, 11, 12 and 14.*
 
 <p>
-  <img src="docs/images/demo-ambre-clair.jpg" width="240" alt="Palette ambre, mode clair">
-  <img src="docs/images/demo-bleu-clair.jpg" width="240" alt="Palette bleue, mode clair">
+  <img src="demo-ambre-clair.jpg" width="240" alt="Palette ambre, mode clair">
+  <img src="demo-bleu-clair.jpg" width="240" alt="Palette bleue, mode clair">
 </p>
 
 ## Pourquoi cette bibliothèque
