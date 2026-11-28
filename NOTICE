@@ -1,0 +1,22 @@
+M3 by GO Studio LLC
+Copyright 2026 Alain's Mubanji (GO Studio)
+
+This product is licensed under the Apache License, Version 2.0.
+
+Credits
+-------
+- This library is designed to be used together with Material Components
+  for Android (https://github.com/material-components/material-components-android)
+  and AndroidX Palette, both licensed under the Apache License, Version 2.0
+  (Copyright The Android Open Source Project / Google). They are not
+  included in this repository.
+
+- SeedScorer is a rewrite for this library of the general principle of the
+  "Score" algorithm of Material Color Utilities
+  (https://github.com/material-foundation/material-color-utilities,
+  Apache License 2.0, Copyright Google LLC).
+
+Trademarks
+----------
+Material Design and Android are trademarks of Google LLC. This project is
+independent: it is not affiliated with, sponsored by or endorsed by Google.
